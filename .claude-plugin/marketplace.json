@@ -14,6 +14,15 @@
         "url": "https://github.com/iltempo/two-cents.git"
       },
       "homepage": "https://github.com/iltempo/two-cents"
+    },
+    {
+      "name": "epistemic-norms",
+      "description": "Anti-sycophancy norms for Claude Code — flag the user's framing, steelman the opposition, label judgment calls, and recommend fresh-session checks for consequential decisions.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/iltempo/epistemic-norms.git"
+      },
+      "homepage": "https://github.com/iltempo/epistemic-norms"
     }
   ]
 }
